@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://trotteursystems.fr/</loc><lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trotteursystems.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trotteursystems.fr/en/"/></url>
+  <url><loc>https://trotteursystems.fr/en/</loc><lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trotteursystems.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trotteursystems.fr/en/"/></url>
+  <url><loc>https://trotteursystems.fr/confidentialite/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://trotteursystems.fr/en/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://trotteursystems.fr/mentions-legales/</loc><lastmod>2026-12-18</lastmod></url>
+</urlset>
